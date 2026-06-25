@@ -36,13 +36,15 @@ My research interests lie in **AI infrastructure**, especially **DiT post-train,
 
 ## 2026
 
-- **[ICML]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Bin Cui, et al. "EchoAttention: Exploiting Token-Pair Redundancy and Frame-Block Similarity for Efficient Long Video Generation." (coming soon)
+- **[arXiv]** **Yifei Xia**, Hao Yuan, Suhan Ling, Haoran Sun, Hanke Zhang, Xupeng Miao, Fangcheng Fu, Bin Cui. ["Adaptive Resource Management and Quality Control for Streaming Video Generation."](https://arxiv.org/abs/2606.15319)
+
+- **[ICML]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Suhan Ling, Xupeng Miao, Huixia Li, Yuxi Ren, Xin Xia, Xuefeng Xiao, Bin Cui. "EchoAttention: Exploiting Token-Pair Redundancy and Frame-Block Similarity for Efficient Long Video Generation." (coming soon)
 
 ## 2025
 
 - **[arXiv]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Hanke Zhang, Xupeng Miao, Yijun Liu, Suhan Ling, Jie Jiang, Bin Cui. ["TridentServe: A Stage-level Serving System for Diffusion Pipelines."](https://arxiv.org/abs/2510.02838)
 
-- **[ICCV]** **Yifei Xia**, Suhan Ling, Fangcheng Fu, Bin Cui, et al. ["Training-free and Adaptive Sparse Attention for Efficient Long Video Generation."](https://openaccess.thecvf.com/content/ICCV2025/html/Xia_Training-free_and_Adaptive_Sparse_Attention_for_Efficient_Long_Video_Generation_ICCV_2025_paper.html)
+- **[ICCV]** **Yifei Xia**, Suhan Ling, Fangcheng Fu, Yujie Wang, Huixia Li, Xuefeng Xiao, Bin Cui. ["Training-free and Adaptive Sparse Attention for Efficient Long Video Generation."](https://openaccess.thecvf.com/content/ICCV2025/html/Xia_Training-free_and_Adaptive_Sparse_Attention_for_Efficient_Long_Video_Generation_ICCV_2025_paper.html)
 
 - **[KDD]** Zheng Chen, Feng Zhang, **Yifei Xia**, Wentao Zhang, Xiaowei Zhu, Wenguang Chen, Xiaoyong Du. ["CompressGNN: Accelerating Graph Neural Network Training via Hierarchical Compression."](https://doi.org/10.1145/3711896.3736888)
 
@@ -50,7 +52,7 @@ My research interests lie in **AI infrastructure**, especially **DiT post-train,
 
 - **[NeurIPS]** **Yifei Xia**, Fangcheng Fu, Wentao Zhang, Jiawei Jiang, Bin Cui. ["Efficient Multi-task LLM Quantization and Serving for Multiple LoRA Adapters."](https://proceedings.neurips.cc/paper_files/paper/2024/hash/747dc7c6566c74eb9a663bcd8d057c78-Abstract-Conference.html)
 
-- **[VLDBJ]** **Yifei Xia**, Feng Zhang, Qingyu Xu, Mingde Zhang, Bingsheng He, et al. ["GPU-Based Butterfly Counting."](https://doi.org/10.1007/s00778-024-00861-0)
+- **[VLDBJ]** **Yifei Xia**, Feng Zhang, Qingyu Xu, Mingde Zhang, Zhiming Yao, Lv Lu, Xiaoyong Du, Dong Deng, Bingsheng He, Siqi Ma. ["GPU-Based Butterfly Counting."](https://doi.org/10.1007/s00778-024-00861-0)
 
 ## 2023
 
