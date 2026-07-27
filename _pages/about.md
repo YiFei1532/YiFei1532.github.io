@@ -38,7 +38,7 @@ My research interests lie in **AI infrastructure**, especially **DiT post-train,
 
 - **[arXiv]** **Yifei Xia**, Hao Yuan, Suhan Ling, Haoran Sun, Hanke Zhang, Xupeng Miao, Fangcheng Fu, Bin Cui. ["Adaptive Resource Management and Quality Control for Streaming Video Generation."](https://arxiv.org/abs/2606.15319)
 
-- **[ICML]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Suhan Ling, Xupeng Miao, Huixia Li, Yuxi Ren, Xin Xia, Xuefeng Xiao, Bin Cui. "EchoAttention: Exploiting Token-Pair Redundancy and Frame-Block Similarity for Efficient Long Video Generation." (coming soon)
+- **[ICML]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Suhan Ling, Xupeng Miao, Huixia Li, Yuxi Ren, Xin Xia, Xuefeng Xiao, Bin Cui. ["EchoAttention: Exploiting Token-Pair Redundancy and Frame-Block Similarity for Efficient Long Video Generation."](https://openreview.net/pdf?id=vZZUCDcjSx)
 
 ## 2025
 
