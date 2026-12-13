@@ -10,11 +10,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I'm Yifei Xia, a second-year Ph.D. student in the [School of Computer Science](https://cs.pku.edu.cn/) at [Peking University](https://www.pku.edu.cn/) and a member of [DAIR Lab](https://pkudair.github.io/), advised by Prof. [Bin Cui](https://cuibinpku.github.io/). I received my B.Sc. degree in Computer Science and Technology from the Turing Experimental Class at [Renmin University of China](https://www.ruc.edu.cn/) in June 2024, where I was advised by Prof. [Feng Zhang](https://fengzhangcs.github.io/).
+Hi! I'm Yifei Xia, a third-year Ph.D. student in the [School of Computer Science](https://cs.pku.edu.cn/) at [Peking University](https://www.pku.edu.cn/) and a member of [DAIR Lab](https://pkudair.github.io/), advised by Prof. [Bin Cui](https://cuibinpku.github.io/). I received my B.Sc. degree in Computer Science and Technology from the Turing Experimental Class at [Renmin University of China](https://www.ruc.edu.cn/) in June 2024, where I was advised by Prof. [Feng Zhang](https://fengzhangcs.github.io/).
 
 I am the creator of [HetuDiT](https://github.com/PKU-DAIR/Hetu-DiT), an efficient and dynamic serving system for image and video generation models, and a developer of [Hetu](https://github.com/PKU-DAIR/Hetu), a high-performance distributed deep learning system for large-scale and automated parallel training, including LLM training workloads.
 
-During my internship at ByteDance, I have been deeply involved in post-training and inference acceleration for the [Seedance 1.0](https://arxiv.org/abs/2506.09113) and [Seedance 2.0](https://arxiv.org/abs/2604.14148) series. Several of my designs, including [AdaSpa](https://openaccess.thecvf.com/content/ICCV2025/html/Xia_Training-free_and_Adaptive_Sparse_Attention_for_Efficient_Long_Video_Generation_ICCV_2025_paper.html), have been deployed in production and widely used across business scenarios.
+During my internship at ByteDance, I was deeply involved in post-training and inference acceleration for the [Seedance 1.0](https://arxiv.org/abs/2506.09113) and [Seedance 2.0](https://arxiv.org/abs/2604.14148) series. Several of my designs, including [AdaSpa](https://openaccess.thecvf.com/content/ICCV2025/html/Xia_Training-free_and_Adaptive_Sparse_Attention_for_Efficient_Long_Video_Generation_ICCV_2025_paper.html), have been deployed in production and widely used across business scenarios.
 
 My research interests lie in **AI infrastructure**, especially **DiT post-train, inference and serving**, **LLM inference and serving**, and multi-modal training/inference systems.
 
@@ -28,11 +28,17 @@ My research interests lie in **AI infrastructure**, especially **DiT post-train,
 
 # 💻 Internships
 
-- **[2024.09 - present]** Research Intern, Seed CV-AI Platform, ByteDance.
+- **[2026.09 - present]** Research Intern, Hunyuan, Tencent.
+
+- **[2024.09 - 2026.08]** Research Intern, Seed CV-AI Platform, ByteDance.
   - **[Seedance 1.0](https://arxiv.org/abs/2506.09113) post-training inference acceleration**: Designed and implemented the sparse attention solution for Seedance 1.0, enabling efficient long-video generation inference in production.
   - **[Seedance 2.0](https://arxiv.org/abs/2604.14148) post-training inference acceleration**: Contributed to post-training and inference acceleration for Seedance 2.0, including sparse attention and quantization-based optimizations.
 
 # 📝 Publications
+
+## 2027
+
+- **[SIGMOD]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Hanke Zhang, Xupeng Miao, Yijun Liu, Suhan Ling, Jie Jiang, Bin Cui. ["TridentServe: A Stage-level Serving System for Diffusion Pipelines."](https://arxiv.org/abs/2510.02838)
 
 ## 2026
 
@@ -41,8 +47,6 @@ My research interests lie in **AI infrastructure**, especially **DiT post-train,
 - **[ICML]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Suhan Ling, Xupeng Miao, Huixia Li, Yuxi Ren, Xin Xia, Xuefeng Xiao, Bin Cui. ["EchoAttention: Exploiting Token-Pair Redundancy and Frame-Block Similarity for Efficient Long Video Generation."](https://openreview.net/pdf?id=vZZUCDcjSx)
 
 ## 2025
-
-- **[arXiv]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Hanke Zhang, Xupeng Miao, Yijun Liu, Suhan Ling, Jie Jiang, Bin Cui. ["TridentServe: A Stage-level Serving System for Diffusion Pipelines."](https://arxiv.org/abs/2510.02838)
 
 - **[ICCV]** **Yifei Xia**, Suhan Ling, Fangcheng Fu, Yujie Wang, Huixia Li, Xuefeng Xiao, Bin Cui. ["Training-free and Adaptive Sparse Attention for Efficient Long Video Generation."](https://openaccess.thecvf.com/content/ICCV2025/html/Xia_Training-free_and_Adaptive_Sparse_Attention_for_Efficient_Long_Video_Generation_ICCV_2025_paper.html)
 
@@ -95,6 +99,16 @@ My research interests lie in **AI infrastructure**, especially **DiT post-train,
 </div>
 
 # 🎖 Honors and Awards
+
+* **Top Ten Academic Achievers Award, Peking University, 2026**
+
+* **NSFC Young Students Basic Research Program (Ph.D. Students), 2026** (**300,000 RMB, only 5 recipients in the School of Computer Science**)
+
+* **CAST Young Science and Technology Talent Cultivation Program (Doctoral Student Special Plan), 2026** (**only 3 recipients in the School of Computer Science**)
+
+* **Merit Student Pacesetter, Peking University, 2026**
+
+* Leo KoGuan Scholarship, Peking University, 2026
 
 * **Peking University Presidential Scholarship, 2025** (**top 1.5%, highest honor for Ph.D. students at Peking University**)
 
