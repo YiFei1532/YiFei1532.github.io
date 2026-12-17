@@ -36,7 +36,11 @@ My research interests lie in **AI infrastructure**, especially **DiT post-train,
 
 # 📝 Publications
 
+\* Equal contribution.
+
 ## 2027
+
+- **[ICLR]** **Yifei Xia**\*, **Hanke Zhang**\*, Jingxi Hu, Hao Yuan, Suhan Ling, Yingli Zhao, Yulong Ao, Xupeng Miao, Fangcheng Fu, Yonghua Lin, Bin Cui. ["HorizonKV: An Overlap-Aware Sparse Attention System for Long-Horizon Autoregressive Video Diffusion."](https://openreview.net/forum?id=csa1maQQt3)
 
 - **[SIGMOD]** **Yifei Xia**, Fangcheng Fu, Hao Yuan, Hanke Zhang, Xupeng Miao, Yijun Liu, Suhan Ling, Jie Jiang, Bin Cui. ["TridentServe: A Stage-level Serving System for Diffusion Pipelines."](https://arxiv.org/abs/2510.02838)
 
